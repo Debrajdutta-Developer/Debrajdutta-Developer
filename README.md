@@ -43,9 +43,9 @@
       <sub>TypeScript · React · Express · AI</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/debrajsentinel/quantum-jit-guardian">Quantum JIT Guardian</a></h3>
-      <p>Research prototype exploring identity-centric just-in-time access, audit integrity, and post-quantum security concepts.</p>
-      <sub>Identity Security · JIT Access · Post-Quantum Research</sub>
+      <h3><a href="https://github.com/debrajsentinel/nayepankh-ai">NayePankh AI</a></h3>
+      <p>AI-assisted resume and opportunity-analysis application.</p>
+      <sub>Applied AI · Resume Analysis · Web Application</sub>
     </td>
   </tr>
   <tr>
