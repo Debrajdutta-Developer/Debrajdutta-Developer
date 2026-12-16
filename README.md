@@ -88,6 +88,7 @@ A selection of lower-level engineering projects:
 |---|---|
 | **[All Projects](./PROJECTS.md)** | Curated public project directory by engineering domain |
 | **[Practice Projects](./PRACTICE-PROJECTS.md)** | Simple HTML/CSS/JavaScript experiments and learning work |
+| **[Repository Inventory](./REPOSITORY-INVENTORY.md)** | Complete owner-repository listing, visibility snapshot, and provisional categories |
 | **[Portfolio Audit](./PORTFOLIO-AUDIT.md)** | Security fixes, documentation changes, CI notes, and follow-up items |
 
 ## Engineering principles
