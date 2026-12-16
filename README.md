@@ -110,6 +110,16 @@ The following public repositories explore databases, runtimes, compilers, storag
 - [ApexSim Engine](https://github.com/Debrajdutta-Developer/apexsim-engine) — discrete-event simulation research.
 - [NeuroAdapt Engine](https://github.com/Debrajdutta-Developer/neuroadapt-engine) — lightweight adaptive-policy and reinforcement-learning research.
 
+## Additional application and analysis projects
+
+- [KHS Study Kit](https://github.com/Debrajdutta-Developer/KHS-study-kit-) — student-learning application prototype covering study planning, textbook uploads, AI-assisted learning workflows, quizzes, and progress views. Supabase migrations and security boundaries are documented in the repository.
+- [Lost & Found Network](https://github.com/Debrajdutta-Developer/v0-lost-and-found-app) — Next.js application prototype for lost/found listings, maps, uploads, and messaging workflows.
+- [Amazon Storefront UI Demo](https://github.com/Debrajdutta-Developer/v0-amazon-clone-app) — Next.js storefront and cart interface prototype; not a live commerce integration.
+- [Passport Photo Studio](https://github.com/Debrajdutta-Developer/pasport-size-photo) — browser-based photo preparation interface using React, TypeScript, and Vite.
+- [Sales Performance Analysis](https://github.com/Debrajdutta-Developer/2nd-project-) — Python/pandas example for cleaning sales data, calculating KPIs, and plotting trends.
+
+These repositories are application and learning prototypes. Their README files describe current setup requirements and limitations; no production deployment or security certification is implied.
+
 ## Tools and technologies
 
 - **Languages:** Python, C, Java, JavaScript/TypeScript
