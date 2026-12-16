@@ -6,22 +6,22 @@ This page groups small, experimental, and learning-oriented repositories separat
 
 | Project | Description | Repository |
 |---|---|---|
-| Birthday Web Page | Small HTML/CSS greeting-page experiment. | [Birthday-](https://github.com/Debrajdutta-Developer/Birthday-) |
-| Birthday Interaction Page | A separate iteration of a simple browser-based greeting experience. | [Birthday-2](https://github.com/Debrajdutta-Developer/Birthday-2) |
-| Birthday Media Page | Small HTML/CSS/JavaScript page with local media assets. | [Birthday-3](https://github.com/Debrajdutta-Developer/Birthday-3) |
-| PC-Free — Legacy Static Web | Earlier static HTML/CSS/JavaScript website experiment. | [PC-Free](https://github.com/Debrajdutta-Developer/PC-Free) |
+| Birthday Web Page | Small HTML/CSS greeting-page experiment. | [Birthday-](https://github.com/debrajsentinel/Birthday-) |
+| Birthday Interaction Page | A separate iteration of a simple browser-based greeting experience. | [Birthday-2](https://github.com/debrajsentinel/Birthday-2) |
+| Birthday Media Page | Small HTML/CSS/JavaScript page with local media assets. | [Birthday-3](https://github.com/debrajsentinel/Birthday-3) |
+| PC-Free — Legacy Static Web | Earlier static HTML/CSS/JavaScript website experiment. | [PC-Free](https://github.com/debrajsentinel/PC-Free) |
 
 ## Personal static pages
 
 | Project | Description | Repository |
 |---|---|---|
-| Personal Resume Website | Static HTML/CSS profile and résumé page; keep contact details and image metadata reviewed before public updates. | [Resume-](https://github.com/Debrajdutta-Developer/Resume-) |
+| Personal Resume Website | Static HTML/CSS profile and résumé page; keep contact details and image metadata reviewed before public updates. | [Resume-](https://github.com/debrajsentinel/Resume-) |
 
 ## Learning and small experiments
 
 | Project | Description | Repository |
 |---|---|---|
-| Learning HTML | Exported ecommerce demo shell with externally hosted JavaScript and CSS assets; retained as an early web experiment, not a maintained application. | [Learning_html](https://github.com/Debrajdutta-Developer/Learning_html) |
+| Learning HTML | Exported ecommerce demo shell with externally hosted JavaScript and CSS assets; retained as an early web experiment, not a maintained application. | [Learning_html](https://github.com/debrajsentinel/Learning_html) |
 
 ## Classification
 
