@@ -1,7 +1,9 @@
 <div align="center">
   <img src="./assets/ghost-profile-banner.svg" alt="The Ghost — Cybersecurity and Systems Engineering" width="100%"/>
   <br/>
-  <p><strong>Cybersecurity · Identity Security · Systems Engineering · Applied AI</strong></p>
+  <h1>Debraj Dutta</h1>
+  <p><strong>Cybersecurity &amp; Systems Security Researcher</strong></p>
+  <p>Identity Security · Zero-Trust Concepts · Security Automation · Applied AI</p>
   <p>Designing, building, and testing practical software with an emphasis on security, correctness, and clear engineering evidence.</p>
   <p>
     <a href="https://github.com/debrajsentinel?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-163d36?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
@@ -101,7 +103,7 @@ A selection of lower-level engineering projects:
 
 ## Connect
 
-- **GitHub:** [@debrajsentinel](https://github.com/debrajsentinel)
+- **GitHub:** [Debraj Dutta](https://github.com/debrajsentinel)
 - **LinkedIn:** [Debraj Dutta](https://www.linkedin.com/in/debraj-dutta-cybersecurity-expert/)
 - **Instagram:** [@hackerdebrajdutta](https://www.instagram.com/hackerdebrajdutta/)
 - **Facebook:** [Debraj Dutta](https://www.facebook.com/share/1CQ4HvKak1/)
