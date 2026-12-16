@@ -4,6 +4,18 @@ I am Debraj Dutta, a cybersecurity-focused student and developer building defens
 
 My work emphasizes practical implementation, testable engineering, clear architecture, and honest separation between implemented capabilities, prototypes, simulations, and planned work.
 
+## AI and research applications
+
+### [GHOST AI](https://github.com/Debrajdutta-Developer/Ghost-AI)
+**Evidence-led research intelligence workspace**
+
+A modular React/TypeScript and Express research workspace for structured reasoning, permitted source discovery, evidence analysis, hypotheses, experiments, and verification. The repository documents deployed components and clearly marks partial or pending production workflows.
+
+### [NayePankh AI](https://github.com/Debrajdutta-Developer/nayepankh-ai)
+**AI-assisted talent discovery and internship analysis**
+
+A TanStack Start application prototype that analyzes submitted resume text and produces structured skill-gap analysis, role suggestions, interview prompts, and learning roadmaps. AI outputs are advisory and are not verified vacancies or hiring decisions.
+
 ## Security focus
 
 - **Detection engineering:** authentication telemetry, event normalization, correlation, and structured alerts
