@@ -129,6 +129,8 @@ The following public repositories explore databases, runtimes, compilers, storag
 - [Amazon Storefront UI Demo](https://github.com/Debrajdutta-Developer/v0-amazon-clone-app) — Next.js storefront and cart interface prototype; not a live commerce integration.
 - [Passport Photo Studio](https://github.com/Debrajdutta-Developer/pasport-size-photo) — browser-based photo preparation interface using React, TypeScript, and Vite.
 - [Sales Performance Analysis](https://github.com/Debrajdutta-Developer/2nd-project-) — Python/pandas example for cleaning sales data, calculating KPIs, and plotting trends.
+- [AI & Robotics Summer Workshop Hub](https://github.com/Debrajdutta-Developer/summer-workshop-hub) — workshop enrolment and enquiry-management prototype with Supabase-backed admin workflows; apply the documented security migration before public use.
+- [NayePankh AI Navigator](https://github.com/Debrajdutta-Developer/naye-pankh-ai-navigator) — AI-assisted opportunity-navigation web application prototype.
 
 These repositories are application and learning prototypes. Their README files describe current setup requirements and limitations; no production deployment or security certification is implied.
 
