@@ -7,8 +7,8 @@
   <p>Designing, building, and testing practical software with an emphasis on security, correctness, and clear engineering evidence.</p>
   <p>
     <a href="https://github.com/debrajsentinel?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-163d36?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
-    <a href="https://www.linkedin.com/in/debraj-dutta-cyber-security/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://github.com/debrajsentinel/Debrajdutta-Developer/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/Project_Directory-View-245b50?style=flat-square" alt="Project directory"/></a>
+    <a href="https://www.linkedin.com/in/debraj-dutta-cybersecurity-expert/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://github.com/debrajsentinel/debrajsentinel/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/Project_Directory-View-245b50?style=flat-square" alt="Project directory"/></a>
   </p>
 </div>
 
@@ -43,16 +43,16 @@
       <sub>TypeScript · React · Express · AI</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/debrajsentinel/VAJRA-SHIELD">VAJRA-SHIELD</a></h3>
-      <p>Defensive security research foundation for telemetry, detection, policy design, and forensic workflows.</p>
-      <sub>Python · Security Research · Defensive Tooling</sub>
+      <h3><a href="https://github.com/debrajsentinel/quantum-jit-guardian">Quantum JIT Guardian</a></h3>
+      <p>Research prototype exploring identity-centric just-in-time access, audit integrity, and post-quantum security concepts.</p>
+      <sub>Identity Security · JIT Access · Post-Quantum Research</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/debrajsentinel/k-packet-fuzz">K-Packet Fuzz</a></h3>
-      <p>Controlled protocol robustness and fuzz-testing research for isolated, authorized test environments.</p>
-      <sub>C · Protocol Testing · Systems</sub>
+      <h3><a href="https://github.com/debrajsentinel/VAJRA-SHIELD-NEXT">VAJRA-SHIELD-NEXT</a></h3>
+      <p>Modular defensive-security engineering prototype for security-event ingestion, rule evaluation, and investigation workflows.</p>
+      <sub>Defensive Security · Event Processing · Python</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/debrajsentinel/shadow-sanitizer">ShadowSanitizer</a></h3>
