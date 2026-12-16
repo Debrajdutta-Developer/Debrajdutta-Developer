@@ -99,7 +99,6 @@ The following public repositories explore databases, runtimes, compilers, storag
 - [OmniRegex Engine](https://github.com/Debrajdutta-Developer/omniregex-engine) — regular-expression automata research in C.
 - [PyTypeInfer Engine](https://github.com/Debrajdutta-Developer/py-type-infer-engine) — Python static type-inference research.
 - [OmniQuery Planner](https://github.com/Debrajdutta-Developer/omniquery-planner) — relational query-planning research.
-- [OmniParser Engine](https://github.com/Debrajdutta-Developer/omniparser-engine) — parser-engine research.
 - [VeloSearch](https://github.com/Debrajdutta-Developer/velosearch) — lexical and vector-search research.
 
 ### Networking, concurrency and simulation
