@@ -68,8 +68,9 @@ Explores shadow-memory tracking, allocation metadata, and runtime diagnostics fo
 These projects extend my work into the lower layers of reliable and secure computing:
 
 - [EtherRoute](https://github.com/Debrajdutta-Developer/etherroute) — userspace networking and transport-protocol research in Java.
-- [AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs) — content-addressable storage and data-integrity engineering in C.
+- [AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs) — experimental content-addressable block-storage prototype in C.
 - [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — a C virtual-machine and execution-debugging research project.
+- [StellarFS](https://github.com/Debrajdutta-Developer/stellar-fs) — in-memory filesystem-structure and block-allocation prototype in C.
 - [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — virtual-machine and language-runtime engineering.
 
 ## Practice and simple web projects
@@ -89,8 +90,8 @@ The following public repositories explore databases, runtimes, compilers, storag
 - [Hyperion DB](https://github.com/Debrajdutta-Developer/hyperion-db) — C storage and transaction-engine research.
 - [KryptonDB](https://github.com/Debrajdutta-Developer/kryptondb) — embedded document database research.
 - [ChronoGraph DB](https://github.com/Debrajdutta-Developer/chronograph-db) — temporal graph storage research.
-- [OmniGraph DB](https://github.com/Debrajdutta-Developer/omnigraph-db) — property-graph engine research.
-- [NexusQL Engine](https://github.com/Debrajdutta-Developer/nexusql-engine) — relational query and execution research.
+- [OmniGraph DB](https://github.com/Debrajdutta-Developer/omnigraph-db) — in-memory property-graph prototype.
+- [NexusQL Engine](https://github.com/Debrajdutta-Developer/nexusql-engine) — experimental relational parser and storage-engine research.
 
 ### Language runtimes and developer tools
 - [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — C virtual-machine and bytecode-runtime research.
