@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">THE GHOST — Cybersecurity and Systems Engineering</title>
+  <desc id="desc">Dark technical profile banner with a subtle grid, teal signal lines, and the title The Ghost.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1110"/>
+      <stop offset="0.55" stop-color="#111b19"/>
+      <stop offset="1" stop-color="#07100f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4de0bd"/>
+      <stop offset="1" stop-color="#83f0d5"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#8adbc7" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+  <path d="M0 270H280L320 230H510L548 192H740" fill="none" stroke="url(#accent)" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M780 0V78L824 122H940L990 172H1200" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="740" cy="192" r="4" fill="#83f0d5"/>
+  <circle cx="990" cy="172" r="4" fill="#83f0d5"/>
+  <rect x="70" y="62" width="5" height="190" rx="2.5" fill="url(#accent)"/>
+  <text x="104" y="132" fill="#83f0d5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="4">DEBRAJ DUTTA / ENGINEERING PORTFOLIO</text>
+  <text x="100" y="208" fill="#f2f7f5" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="1">THE GHOST</text>
+  <text x="104" y="250" fill="#b8cbc5" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="1.2">CYBERSECURITY  ·  IDENTITY  ·  SYSTEMS ENGINEERING</text>
+  <text x="104" y="294" fill="#6f9388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">BUILD  /  TEST  /  VERIFY  /  IMPROVE</text>
+  <g fill="#83f0d5" opacity=".65">
+    <circle cx="1070" cy="78" r="3"/><circle cx="1094" cy="78" r="3"/><circle cx="1118" cy="78" r="3"/>
+  </g>
+  <text x="1070" y="112" fill="#6f9388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">SYS / 001</text>
+</svg>
