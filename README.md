@@ -4,9 +4,9 @@
   <p><strong>Cybersecurity · Identity Security · Systems Engineering · Applied AI</strong></p>
   <p>Designing, building, and testing practical software with an emphasis on security, correctness, and clear engineering evidence.</p>
   <p>
-    <a href="https://github.com/Debrajdutta-Developer?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-163d36?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
+    <a href="https://github.com/debrajsentinel?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-163d36?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
     <a href="https://www.linkedin.com/in/debraj-dutta-cyber-security/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/Project_Directory-View-245b50?style=flat-square" alt="Project directory"/></a>
+    <a href="https://github.com/debrajsentinel/Debrajdutta-Developer/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/Project_Directory-View-245b50?style=flat-square" alt="Project directory"/></a>
   </p>
 </div>
 
@@ -14,7 +14,7 @@
 
 ## Focus
 
-- **Cybersecurity:** defensive detection, identity and access security, API security, auditability, and security automation.
+- **Cybersecurity:** defensive security monitoring, identity and access management (IAM), authentication and authorization, API security, cloud and workload identity, auditability, and security automation.
 - **Systems engineering:** memory safety, virtual machines, storage engines, databases, networking, and runtime design.
 - **Applied AI:** research workflows, structured analysis, and AI-assisted applications.
 - **Engineering practice:** source-backed claims, regression tests, reproducible checks, and explicit prototype boundaries.
@@ -24,36 +24,36 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/IdentityGuard">IdentityGuard</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/IdentityGuard">IdentityGuard</a></h3>
       <p>Identity-security API and policy platform exploring authentication telemetry, explainable access decisions, and audit records.</p>
       <sub>Python · FastAPI · IAM · Auditability</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/SentinelLog">SentinelLog</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/SentinelLog">SentinelLog</a></h3>
       <p>Defensive authentication-log analyzer with configurable detection rules and structured alerts.</p>
       <sub>Python · Detection Engineering · CLI</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/Ghost-AI">GHOST AI</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/Ghost-AI">GHOST AI</a></h3>
       <p>Research workspace for structured reasoning, evidence analysis, hypotheses, and verification workflows.</p>
       <sub>TypeScript · React · Express · AI</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/VAJRA-SHIELD">VAJRA-SHIELD</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/VAJRA-SHIELD">VAJRA-SHIELD</a></h3>
       <p>Defensive security research foundation for telemetry, detection, policy design, and forensic workflows.</p>
       <sub>Python · Security Research · Defensive Tooling</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/k-packet-fuzz">K-Packet Fuzz</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/k-packet-fuzz">K-Packet Fuzz</a></h3>
       <p>Controlled protocol robustness and fuzz-testing research for isolated, authorized test environments.</p>
       <sub>C · Protocol Testing · Systems</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debrajdutta-Developer/shadow-sanitizer">ShadowSanitizer</a></h3>
+      <h3><a href="https://github.com/debrajsentinel/shadow-sanitizer">ShadowSanitizer</a></h3>
       <p>Native memory diagnostics research focused on allocation metadata and runtime checks.</p>
       <sub>C · Memory Safety · Runtime Diagnostics</sub>
     </td>
@@ -64,11 +64,11 @@
 
 A selection of lower-level engineering projects:
 
-- **[AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs)** — experimental content-addressable block-storage prototype.
-- **[Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm)** — virtual-machine and bytecode execution research.
-- **[ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm)** — language runtime and garbage-collection engineering.
-- **[AetherKV](https://github.com/Debrajdutta-Developer/aether-kv-lsm-storage)** — LSM-style key-value storage research.
-- **[VeloSearch](https://github.com/Debrajdutta-Developer/velosearch)** — lexical and vector-search research.
+- **[AegisFS](https://github.com/debrajsentinel/aegis-fs)** — experimental content-addressable block-storage prototype.
+- **[Phantasm-VM](https://github.com/debrajsentinel/phantasm-vm)** — virtual-machine and bytecode execution research.
+- **[ByteScript VM](https://github.com/debrajsentinel/bytescript-vm)** — language runtime and garbage-collection engineering.
+- **[AetherKV](https://github.com/debrajsentinel/aether-kv-lsm-storage)** — LSM-style key-value storage research.
+- **[VeloSearch](https://github.com/debrajsentinel/velosearch)** — lexical and vector-search research.
 
 ## Technology
 
@@ -101,8 +101,11 @@ A selection of lower-level engineering projects:
 
 ## Connect
 
-- **GitHub:** [@Debrajdutta-Developer](https://github.com/Debrajdutta-Developer)
-- **LinkedIn:** [Debraj Dutta](https://www.linkedin.com/in/debraj-dutta-cyber-security/)
+- **GitHub:** [@debrajsentinel](https://github.com/debrajsentinel)
+- **LinkedIn:** [Debraj Dutta](https://www.linkedin.com/in/debraj-dutta-cybersecurity-expert/)
+- **Instagram:** [@hackerdebrajdutta](https://www.instagram.com/hackerdebrajdutta/)
+- **Facebook:** [Debraj Dutta](https://www.facebook.com/share/1CQ4HvKak1/)
+- **Email:** [debrajdutta200de@gmail.com](mailto:debrajdutta200de@gmail.com)
 
 <div align="center">
   <sub>THE GHOST · BUILD / TEST / VERIFY / IMPROVE</sub>
