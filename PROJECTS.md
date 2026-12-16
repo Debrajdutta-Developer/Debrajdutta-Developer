@@ -11,7 +11,6 @@ A curated index of public repositories, grouped by engineering domain. Maturity 
 | [VAJRA-SHIELD](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD) | Defensive security research foundation |
 | [K-Packet Fuzz](https://github.com/Debrajdutta-Developer/k-packet-fuzz) | Controlled protocol robustness testing |
 | [ShadowSanitizer](https://github.com/Debrajdutta-Developer/shadow-sanitizer) | Native memory diagnostics |
-| [Quantum JIT Guardian](https://github.com/Debrajdutta-Developer/quantum-jit-guardian) | Identity and just-in-time access research |
 | [GCP Bridge API](https://github.com/Debrajdutta-Developer/gcp-bridge-api) | Cloud integration/API research |
 
 ## AI and research applications
