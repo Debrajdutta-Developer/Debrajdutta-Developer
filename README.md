@@ -78,6 +78,38 @@ Small HTML/CSS/JavaScript experiments are grouped separately so they do not dilu
 
 - [Practice Projects Index](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PRACTICE-PROJECTS.md) — simple web pages, learning exercises, and legacy static-site experiments.
 
+## Additional systems and developer-tool research
+
+The following public repositories explore databases, runtimes, compilers, storage, search, and simulation. They are independent research implementations; feature maturity and performance should be assessed from each repository's source, tests, and CI results.
+
+### Data systems and storage
+- [AetherKV](https://github.com/Debrajdutta-Developer/aether-kv-lsm-storage) — Java LSM-style key-value storage research.
+- [ColumnaDB](https://github.com/Debrajdutta-Developer/columnadb) — Java column-oriented analytical database research.
+- [DistribuLog](https://github.com/Debrajdutta-Developer/distribulog-consensus-engine) — replicated-log and consensus research.
+- [Hyperion DB](https://github.com/Debrajdutta-Developer/hyperion-db) — C storage and transaction-engine research.
+- [KryptonDB](https://github.com/Debrajdutta-Developer/kryptondb) — embedded document database research.
+- [ChronoGraph DB](https://github.com/Debrajdutta-Developer/chronograph-db) — temporal graph storage research.
+- [OmniGraph DB](https://github.com/Debrajdutta-Developer/omnigraph-db) — property-graph engine research.
+- [NexusQL Engine](https://github.com/Debrajdutta-Developer/nexusql-engine) — relational query and execution research.
+
+### Language runtimes and developer tools
+- [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — C virtual-machine and bytecode-runtime research.
+- [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — deterministic virtual-machine and execution-debugging research.
+- [OmniLisp Interpreter](https://github.com/Debrajdutta-Developer/omnilisp-interpreter) — C interpreter and runtime research.
+- [OmniRegex Engine](https://github.com/Debrajdutta-Developer/omniregex-engine) — regular-expression automata research in C.
+- [PyTypeInfer Engine](https://github.com/Debrajdutta-Developer/py-type-infer-engine) — Python static type-inference research.
+- [OmniQuery Planner](https://github.com/Debrajdutta-Developer/omniquery-planner) — relational query-planning research.
+- [OmniParser Engine](https://github.com/Debrajdutta-Developer/omniparser-engine) — parser-engine research.
+- [VeloSearch](https://github.com/Debrajdutta-Developer/velosearch) — lexical and vector-search research.
+
+### Networking, concurrency and simulation
+- [EtherRoute](https://github.com/Debrajdutta-Developer/etherroute) — userspace networking and transport-protocol research.
+- [VortexScheduler](https://github.com/Debrajdutta-Developer/vortex-scheduler-coroutine-runtime) — C coroutine scheduler/runtime research.
+- [OmniStream MQ](https://github.com/Debrajdutta-Developer/omnistream-mq) — Java messaging and event-streaming research.
+- [ChronosEngine](https://github.com/Debrajdutta-Developer/chronos-engine) — hybrid logical clock and event-sequencing research.
+- [ApexSim Engine](https://github.com/Debrajdutta-Developer/apexsim-engine) — discrete-event simulation research.
+- [NeuroAdapt Engine](https://github.com/Debrajdutta-Developer/neuroadapt-engine) — lightweight adaptive-policy and reinforcement-learning research.
+
 ## Tools and technologies
 
 - **Languages:** Python, C, Java, JavaScript/TypeScript
