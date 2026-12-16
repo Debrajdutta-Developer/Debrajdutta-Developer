@@ -73,3 +73,14 @@ This file records the repository cleanup and review work completed during the po
 - `The-Ghost-Club` was not modified.
 - Repository visibility was not changed; no repositories were deleted.
 - This audit does not claim every repository is production-ready. Prototype status and unverified capabilities are documented rather than overstated.
+
+
+## Portfolio review — 16 December 2026
+
+- Reviewed the owner's 100 public repositories and checked README presence/structure across the listing.
+- Confirmed the profile repository is `debrajsentinel/debrajsentinel`; replaced legacy owner URLs in the project directory, practice-project index, and repository inventory.
+- Corrected the profile README's project-directory URL and LinkedIn URL.
+- Refreshed featured work to highlight IdentityGuard, SentinelLog, GHOST AI, Quantum JIT Guardian, VAJRA-SHIELD-NEXT, and ShadowSanitizer.
+- Identified repositories requiring a naming/documentation follow-up, including `ChatGPT-`, `Birthday-2`, `Birthday-3`, `blender-ai-studio`, `Learning_html`, and `Sevaone`; no repository was renamed or deleted during this review.
+- Found repositories without a root README in the checked listing, including `Nexus`, `wingman-ai`, `shadowbound-backend`, `wedding-`, `The-Ghost-study-app`, `Cafe`, and others. These need source inspection before accurate documentation can be written.
+- Repository visibility was not changed. No stars, followers, or activity were fabricated.
