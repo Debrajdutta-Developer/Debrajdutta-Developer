@@ -17,23 +17,30 @@ My work emphasizes practical implementation, testable engineering, clear archite
 ### [SentinelLog](https://github.com/Debrajdutta-Developer/SentinelLog)
 **Defensive authentication-log analyzer · Python**
 
-Parses normalized authentication events and OpenSSH-style logs, applies configurable detection rules, and emits human-readable or JSON alerts. The repository includes example data, tests, detection documentation, and CI.
+Parses normalized authentication events and OpenSSH-style logs, applies configurable detection rules, and emits human-readable or JSON alerts. Includes sample data, tests, detection documentation, and CI.
 
 **Focus:** detection engineering · event normalization · log analysis · Python CLI
 
 ### [IdentityGuard](https://github.com/Debrajdutta-Developer/IdentityGuard)
 **Identity-security API and policy platform · Python**
 
-Implements an identity-aware event evaluation workflow with access decisions, audit records, security controls, and integration points for PostgreSQL, Redis, and SPIFFE/SPIRE. Deployment-specific controls must be verified in the target environment.
+Implements identity-aware event evaluation, access decisions, audit records, security controls, and integration points for PostgreSQL, Redis, and SPIFFE/SPIRE. Deployment-specific controls must be verified in the target environment.
 
 **Focus:** IAM · authorization · audit logging · workload identity
 
 ### [VAJRA-SHIELD-NEXT](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD-NEXT)
 **Modular defensive security platform · Python**
 
-A modular security-engineering project covering event ingestion, detection rules, correlation, access controls, audit integrity, storage, and a web interface. Treat its test and security reports as repository evidence, not as independent certification.
+Explores event ingestion, detection rules, correlation, access controls, audit integrity, evidence storage, and analyst-facing workflows. Historical test and security reports are repository evidence, not independent certification.
 
 **Focus:** SIEM concepts · detection · incident workflows · security engineering
+
+### [VAJRA-SHIELD](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD)
+**Self-hosted cyber defence research foundation**
+
+An independent research foundation organized around defensive telemetry, detection, analysis, policy-constrained response, and forensic assurance. Its intended architecture and current implementation should be evaluated separately.
+
+**Focus:** self-hosted security · defensive analysis · policy design · forensics
 
 ### [Quantum JIT Guardian](https://github.com/Debrajdutta-Developer/quantum-jit-guardian)
 **Identity and just-in-time access research · TypeScript**
@@ -45,20 +52,25 @@ Explores JIT access workflows, workload identity concepts, audit integrity, and 
 ### [K-Packet Fuzz](https://github.com/Debrajdutta-Developer/k-packet-fuzz)
 **Network protocol robustness research · C11**
 
-A controlled protocol-fuzzing research project with packet parsing, mutation, deterministic test cases, and integration-oriented validation. Use only in isolated, authorized test environments.
+A controlled protocol-fuzzing research project with deterministic test cases and integration-oriented validation. Use only in isolated, explicitly authorized test environments.
 
 **Focus:** protocol security · fuzz testing · C systems programming
 
 ### [ShadowSanitizer](https://github.com/Debrajdutta-Developer/shadow-sanitizer)
 **Native memory diagnostics research · C11**
 
-Explores shadow-memory tracking, allocation metadata, redzones, and runtime diagnostics for native-code memory-safety testing.
+Explores shadow-memory tracking, allocation metadata, and runtime diagnostics for native-code memory-safety testing.
 
 **Focus:** memory safety · systems programming · defensive diagnostics
 
 ## Systems and infrastructure engineering
 
-I also build and study storage engines, networking components, virtual machines, databases, and developer tools. These projects support my broader interest in secure and reliable infrastructure.
+These projects extend my work into the lower layers of reliable and secure computing:
+
+- [EtherRoute](https://github.com/Debrajdutta-Developer/etherroute) — userspace networking and transport-protocol research in Java.
+- [AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs) — content-addressable storage and data-integrity engineering in C.
+- [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — a C virtual-machine and execution-debugging research project.
+- [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — virtual-machine and language-runtime engineering.
 
 ## Tools and technologies
 
