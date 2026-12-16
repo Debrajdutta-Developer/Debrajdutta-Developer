@@ -72,6 +72,12 @@ These projects extend my work into the lower layers of reliable and secure compu
 - [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — a C virtual-machine and execution-debugging research project.
 - [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — virtual-machine and language-runtime engineering.
 
+## Practice and simple web projects
+
+Small HTML/CSS/JavaScript experiments are grouped separately so they do not dilute the main engineering portfolio.
+
+- [Practice Projects Index](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PRACTICE-PROJECTS.md) — simple web pages, learning exercises, and legacy static-site experiments.
+
 ## Tools and technologies
 
 - **Languages:** Python, C, Java, JavaScript/TypeScript
