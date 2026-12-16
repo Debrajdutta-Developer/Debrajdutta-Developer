@@ -90,6 +90,7 @@ These projects extend my work into the lower layers of reliable and secure compu
 Small HTML/CSS/JavaScript experiments are grouped separately so they do not dilute the main engineering portfolio.
 
 - [Practice Projects Index](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PRACTICE-PROJECTS.md) — simple web pages, learning exercises, and legacy static-site experiments.
+- [Portfolio Audit](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PORTFOLIO-AUDIT.md) — merged changes, CI status, and manual follow-up items.
 
 ## Additional systems and developer-tool research
 
