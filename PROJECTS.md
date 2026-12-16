@@ -1,5 +1,37 @@
 # Project Directory
 
+## Portfolio tiers
+
+The ordering below is a **portfolio presentation guide**, not a claim that any project is production-certified. Projects are grouped by the documentation and implementation evidence reviewed so far; maturity should be reassessed as tests, demos, and source reviews improve.
+
+### Tier 1 — Featured projects
+
+These are the strongest current candidates to appear first on the profile:
+
+1. [IdentityGuard](https://github.com/debrajsentinel/IdentityGuard) — identity-security API, policy evaluation, and auditability.
+2. [SentinelLog](https://github.com/debrajsentinel/SentinelLog) — defensive authentication-log analysis and detection rules.
+3. [GHOST AI](https://github.com/debrajsentinel/Ghost-AI) — evidence-led research and verification workspace.
+4. [NayePankh AI](https://github.com/debrajsentinel/nayepankh-ai) — AI-assisted resume and opportunity analysis.
+5. [VAJRA-SHIELD-NEXT](https://github.com/debrajsentinel/VAJRA-SHIELD-NEXT) — modular defensive-security engineering prototype.
+
+### Tier 2 — Developing projects and technical experiments
+
+Keep these visible, but below the featured projects until implementation, tests, documentation, and demonstrations are stronger:
+
+- **Security research:** [Quantum JIT Guardian](https://github.com/debrajsentinel/quantum-jit-guardian), [VAJRA-SHIELD](https://github.com/debrajsentinel/VAJRA-SHIELD), [K-Packet Fuzz](https://github.com/debrajsentinel/k-packet-fuzz), [ShadowSanitizer](https://github.com/debrajsentinel/shadow-sanitizer).
+- **Systems engineering:** [ByteScript VM](https://github.com/debrajsentinel/bytescript-vm), [AetherKV](https://github.com/debrajsentinel/aether-kv-lsm-storage), [AegisFS](https://github.com/debrajsentinel/aegis-fs), [EtherRoute](https://github.com/debrajsentinel/etherroute), [VeloSearch](https://github.com/debrajsentinel/velosearch), and the other database/runtime experiments listed below.
+- **Applications and community work:** [AI & Robotics Workshop](https://github.com/debrajsentinel/ai-robotics-workshop), [Summer Workshop Hub](https://github.com/debrajsentinel/summer-workshop-hub), [Workshop Frontend](https://github.com/debrajsentinel/workshop-frontend), [Workshop Backend](https://github.com/debrajsentinel/workshop-backend), [FleetOS ERP](https://github.com/debrajsentinel/fleetos-erp), [WedFlow](https://github.com/debrajsentinel/wedflow), and [The Ghost Study App](https://github.com/debrajsentinel/The-Ghost-study-app).
+
+### Tier 3 — Practice, early experiments, and low-priority repositories
+
+These belong at the bottom of the portfolio and should not compete with the main cybersecurity and systems work:
+
+- [Practice Projects Index](./PRACTICE-PROJECTS.md) — simple web pages, learning exercises, and personal demos.
+- Small demos, template exports, and experimental repositories that do not yet have a clear README, tests, or a working demonstration.
+- Empty or near-empty repositories should remain unfeatured until they contain a useful implementation.
+
+---
+
 A curated index of public repositories, grouped by engineering domain. Maturity varies by project; consult each repository's README, source, tests, and CI before relying on a capability.
 
 ## Cybersecurity and defensive engineering
