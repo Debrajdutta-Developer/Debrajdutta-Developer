@@ -15,7 +15,7 @@ This page groups small, experimental, and learning-oriented repositories separat
 
 | Project | Description | Repository |
 |---|---|---|
-| Learning HTML | Early web-learning repository. Its current contents should be reviewed before treating it as a complete standalone project. | [Learning_html](https://github.com/Debrajdutta-Developer/Learning_html) |
+| Learning HTML | Exported ecommerce demo shell with externally hosted JavaScript and CSS assets; retained as an early web experiment, not a maintained application. | [Learning_html](https://github.com/Debrajdutta-Developer/Learning_html) |
 
 ## Classification
 
