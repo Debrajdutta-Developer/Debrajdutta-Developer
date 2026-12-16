@@ -11,6 +11,12 @@ This page groups small, experimental, and learning-oriented repositories separat
 | Birthday Media Page | Small HTML/CSS/JavaScript page with local media assets. | [Birthday-3](https://github.com/Debrajdutta-Developer/Birthday-3) |
 | PC-Free — Legacy Static Web | Earlier static HTML/CSS/JavaScript website experiment. | [PC-Free](https://github.com/Debrajdutta-Developer/PC-Free) |
 
+## Personal static pages
+
+| Project | Description | Repository |
+|---|---|---|
+| Personal Resume Website | Static HTML/CSS profile and résumé page; keep contact details and image metadata reviewed before public updates. | [Resume-](https://github.com/Debrajdutta-Developer/Resume-) |
+
 ## Learning and small experiments
 
 | Project | Description | Repository |
