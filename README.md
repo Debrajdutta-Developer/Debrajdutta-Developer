@@ -1,68 +1,80 @@
 # The Ghost | Cybersecurity & Security Engineering
 
-I am Debraj Dutta, a cybersecurity-focused student and developer building practical defensive security tools and exploring identity-centric infrastructure.
+I am Debraj Dutta, a cybersecurity-focused student and developer building defensive security tools and exploring identity-centric infrastructure.
 
-I focus on turning security concepts into working, testable projects, documenting design decisions, and being explicit about what is implemented versus what remains experimental.
+My work emphasizes practical implementation, testable engineering, clear architecture, and honest separation between implemented capabilities, prototypes, simulations, and planned work.
 
 ## Security focus
 
-- **Security monitoring & detection engineering** — authentication telemetry, event normalization, correlation, and structured alerts
-- **Identity & access security** — authentication, authorization, policy decisions, tenant isolation, and auditability
-- **Zero Trust & workload identity** — learning and implementing identity-aware system designs, including SPIFFE/SPIRE concepts
-- **Python security automation** — command-line tooling, parsing, detection workflows, and test automation
-- **Cloud and infrastructure security** — secure configuration, service boundaries, and operational controls
+- **Detection engineering:** authentication telemetry, event normalization, correlation, and structured alerts
+- **Identity and access security:** authentication, authorization, policy evaluation, tenant isolation, and auditability
+- **Zero Trust and workload identity:** identity-aware architecture and SPIFFE/SPIRE concepts
+- **Security automation:** Python tooling, log analysis, test automation, and defensive workflows
+- **Systems security:** memory safety, protocol robustness, and secure infrastructure design
 
 ## Selected cybersecurity projects
 
 ### [SentinelLog](https://github.com/Debrajdutta-Developer/SentinelLog)
-**Defensive authentication-log analyzer | Python**
+**Defensive authentication-log analyzer · Python**
 
-Parses normalized authentication events and OpenSSH-style logs, applies configurable detection rules, and emits human-readable or JSON alerts. Includes deterministic tests and CI.
+Parses normalized authentication events and OpenSSH-style logs, applies configurable detection rules, and emits human-readable or JSON alerts. The repository includes example data, tests, detection documentation, and CI.
 
-**Focus:** log analysis · detection logic · event normalization · Python CLI
+**Focus:** detection engineering · event normalization · log analysis · Python CLI
 
 ### [IdentityGuard](https://github.com/Debrajdutta-Developer/IdentityGuard)
-**Identity-security API and policy prototype | Python**
+**Identity-security API and policy platform · Python**
 
-Explores identity-aware event evaluation, access decisions, tenant-scoped audit records, rate limiting, and workload-identity integration points. Advanced SPIFFE/SPIRE and mTLS capabilities must be evaluated against the actual deployment configuration before being described as production-enforced.
+Implements an identity-aware event evaluation workflow with access decisions, audit records, security controls, and integration points for PostgreSQL, Redis, and SPIFFE/SPIRE. Deployment-specific controls must be verified in the target environment.
 
-**Focus:** IAM · authorization · audit logging · Zero Trust concepts
+**Focus:** IAM · authorization · audit logging · workload identity
 
-### [VAJRA-SHIELD](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD)
-**Defensive security research foundation**
+### [VAJRA-SHIELD-NEXT](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD-NEXT)
+**Modular defensive security platform · Python**
 
-A research project organized around security telemetry, detection, correlation, investigation support, and forensic assurance. Its README describes the intended architecture; consult the source and roadmap for implemented functionality.
+A modular security-engineering project covering event ingestion, detection rules, correlation, access controls, audit integrity, storage, and a web interface. Treat its test and security reports as repository evidence, not as independent certification.
 
-**Focus:** defensive security architecture · detection engineering · forensic assurance
+**Focus:** SIEM concepts · detection · incident workflows · security engineering
 
 ### [Quantum JIT Guardian](https://github.com/Debrajdutta-Developer/quantum-jit-guardian)
-**Identity and just-in-time access research project**
+**Identity and just-in-time access research · TypeScript**
 
-Explores JIT access workflows, workload identity concepts, audit integrity, and post-quantum cryptography ideas. Some dashboard data is synthetic, so demonstrations should not be mistaken for verified production telemetry or deployed cryptographic controls.
+Explores JIT access workflows, workload identity concepts, audit integrity, and post-quantum cryptography. Dashboard demonstrations may include synthetic telemetry and should not be interpreted as verified production operations.
 
 **Focus:** identity security · JIT access · audit integrity · PQC research
 
+### [K-Packet Fuzz](https://github.com/Debrajdutta-Developer/k-packet-fuzz)
+**Network protocol robustness research · C11**
+
+A controlled protocol-fuzzing research project with packet parsing, mutation, deterministic test cases, and integration-oriented validation. Use only in isolated, authorized test environments.
+
+**Focus:** protocol security · fuzz testing · C systems programming
+
+### [ShadowSanitizer](https://github.com/Debrajdutta-Developer/shadow-sanitizer)
+**Native memory diagnostics research · C11**
+
+Explores shadow-memory tracking, allocation metadata, redzones, and runtime diagnostics for native-code memory-safety testing.
+
+**Focus:** memory safety · systems programming · defensive diagnostics
+
+## Systems and infrastructure engineering
+
+I also build and study storage engines, networking components, virtual machines, databases, and developer tools. These projects support my broader interest in secure and reliable infrastructure.
+
 ## Tools and technologies
 
-**Languages:** Python, Java, C, JavaScript/TypeScript, Kotlin
+- **Languages:** Python, C, Java, JavaScript/TypeScript
+- **Security topics:** authentication, access control, API security, audit logging, detection engineering, Zero Trust concepts
+- **Infrastructure:** Linux, Git, GitHub Actions, PostgreSQL, Docker, REST APIs
 
-**Security & infrastructure topics:** authentication logs, access control, API security, audit logging, Zero Trust concepts, SPIFFE/SPIRE concepts, TLS/mTLS concepts
+This list reflects tools and topics used or explored across projects; it is not a claim of professional proficiency in every item.
 
-**Development:** Git, GitHub Actions, Linux, REST APIs, PostgreSQL, Docker
-
-*This list reflects tools and topics used or explored across projects; it is not a claim of professional-level proficiency in every item.*
-
-## How I approach security engineering
+## Engineering principles
 
 - Build for authorized, defensive use.
-- Validate claims against source code, tests, and reproducible demonstrations.
-- Separate implemented features from prototypes, simulations, and roadmap items.
-- Treat alerts as signals for investigation, not automatic proof of compromise.
+- Verify claims against source code, tests, and reproducible demonstrations.
+- Distinguish implemented features from prototypes, simulations, and roadmap items.
+- Treat detection output as an investigative signal, not proof of compromise.
 - Never publish credentials, private data, or sensitive operational details.
-
-## Beyond cybersecurity
-
-I also experiment with systems programming, databases, Android development, and full-stack applications. These projects remain part of my broader engineering learning, while this profile prioritizes cybersecurity work.
 
 ## Connect
 
