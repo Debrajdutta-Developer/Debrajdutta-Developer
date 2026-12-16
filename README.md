@@ -1,161 +1,108 @@
-# The Ghost | Cybersecurity & Security Engineering
+<div align="center">
+  <img src="./assets/ghost-profile-banner.svg" alt="The Ghost — Cybersecurity and Systems Engineering" width="100%"/>
+  <br/>
+  <p><strong>Cybersecurity · Identity Security · Systems Engineering · Applied AI</strong></p>
+  <p>Designing, building, and testing practical software with an emphasis on security, correctness, and clear engineering evidence.</p>
+  <p>
+    <a href="https://github.com/Debrajdutta-Developer?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-163d36?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
+    <a href="https://www.linkedin.com/in/debraj-dutta-cyber-security/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PROJECTS.md"><img src="https://img.shields.io/badge/Project_Directory-View-245b50?style=flat-square" alt="Project directory"/></a>
+  </p>
+</div>
 
-I am Debraj Dutta, a cybersecurity-focused student and developer building defensive security tools and exploring identity-centric infrastructure.
+---
 
-My work emphasizes practical implementation, testable engineering, clear architecture, and honest separation between implemented capabilities, prototypes, simulations, and planned work.
+## Focus
 
-## AI and research applications
+- **Cybersecurity:** defensive detection, identity and access security, API security, auditability, and security automation.
+- **Systems engineering:** memory safety, virtual machines, storage engines, databases, networking, and runtime design.
+- **Applied AI:** research workflows, structured analysis, and AI-assisted applications.
+- **Engineering practice:** source-backed claims, regression tests, reproducible checks, and explicit prototype boundaries.
 
-### [GHOST AI](https://github.com/Debrajdutta-Developer/Ghost-AI)
-**Evidence-led research intelligence workspace**
+## Featured work
 
-A modular React/TypeScript and Express research workspace for structured reasoning, permitted source discovery, evidence analysis, hypotheses, experiments, and verification. The repository documents deployed components and clearly marks partial or pending production workflows.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/IdentityGuard">IdentityGuard</a></h3>
+      <p>Identity-security API and policy platform exploring authentication telemetry, explainable access decisions, and audit records.</p>
+      <sub>Python · FastAPI · IAM · Auditability</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/SentinelLog">SentinelLog</a></h3>
+      <p>Defensive authentication-log analyzer with configurable detection rules and structured alerts.</p>
+      <sub>Python · Detection Engineering · CLI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/Ghost-AI">GHOST AI</a></h3>
+      <p>Research workspace for structured reasoning, evidence analysis, hypotheses, and verification workflows.</p>
+      <sub>TypeScript · React · Express · AI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/VAJRA-SHIELD">VAJRA-SHIELD</a></h3>
+      <p>Defensive security research foundation for telemetry, detection, policy design, and forensic workflows.</p>
+      <sub>Python · Security Research · Defensive Tooling</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/k-packet-fuzz">K-Packet Fuzz</a></h3>
+      <p>Controlled protocol robustness and fuzz-testing research for isolated, authorized test environments.</p>
+      <sub>C · Protocol Testing · Systems</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Debrajdutta-Developer/shadow-sanitizer">ShadowSanitizer</a></h3>
+      <p>Native memory diagnostics research focused on allocation metadata and runtime checks.</p>
+      <sub>C · Memory Safety · Runtime Diagnostics</sub>
+    </td>
+  </tr>
+</table>
 
-### [NayePankh AI](https://github.com/Debrajdutta-Developer/nayepankh-ai)
-**AI-assisted talent discovery and internship analysis**
+## Systems engineering
 
-A TanStack Start application prototype that analyzes submitted resume text and produces structured skill-gap analysis, role suggestions, interview prompts, and learning roadmaps. AI outputs are advisory and are not verified vacancies or hiring decisions.
+A selection of lower-level engineering projects:
 
-## Security focus
+- **[AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs)** — experimental content-addressable block-storage prototype.
+- **[Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm)** — virtual-machine and bytecode execution research.
+- **[ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm)** — language runtime and garbage-collection engineering.
+- **[AetherKV](https://github.com/Debrajdutta-Developer/aether-kv-lsm-storage)** — LSM-style key-value storage research.
+- **[VeloSearch](https://github.com/Debrajdutta-Developer/velosearch)** — lexical and vector-search research.
 
-- **Detection engineering:** authentication telemetry, event normalization, correlation, and structured alerts
-- **Identity and access security:** authentication, authorization, policy evaluation, tenant isolation, and auditability
-- **Zero Trust and workload identity:** identity-aware architecture and SPIFFE/SPIRE concepts
-- **Security automation:** Python tooling, log analysis, test automation, and defensive workflows
-- **Systems security:** memory safety, protocol robustness, and secure infrastructure design
+## Technology
 
-## Selected cybersecurity projects
+<p>
+  <img src="https://img.shields.io/badge/Python-1f425f?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-283593?style=flat-square&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Java-9b4d20?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/TypeScript-235a97?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-315b7d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-222222?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
 
-### [SentinelLog](https://github.com/Debrajdutta-Developer/SentinelLog)
-**Defensive authentication-log analyzer · Python**
+## Explore
 
-Parses normalized authentication events and OpenSSH-style logs, applies configurable detection rules, and emits human-readable or JSON alerts. Includes sample data, tests, detection documentation, and CI.
-
-**Focus:** detection engineering · event normalization · log analysis · Python CLI
-
-### [IdentityGuard](https://github.com/Debrajdutta-Developer/IdentityGuard)
-**Identity-security API and policy platform · Python**
-
-Implements identity-aware event evaluation, access decisions, audit records, security controls, and integration points for PostgreSQL, Redis, and SPIFFE/SPIRE. Deployment-specific controls must be verified in the target environment.
-
-**Focus:** IAM · authorization · audit logging · workload identity
-
-### [VAJRA-SHIELD-NEXT](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD-NEXT)
-**Modular defensive security platform · Python**
-
-Explores event ingestion, detection rules, correlation, access controls, audit integrity, evidence storage, and analyst-facing workflows. Historical test and security reports are repository evidence, not independent certification.
-
-**Focus:** SIEM concepts · detection · incident workflows · security engineering
-
-### [VAJRA-SHIELD](https://github.com/Debrajdutta-Developer/VAJRA-SHIELD)
-**Self-hosted cyber defence research foundation**
-
-An independent research foundation organized around defensive telemetry, detection, analysis, policy-constrained response, and forensic assurance. Its intended architecture and current implementation should be evaluated separately.
-
-**Focus:** self-hosted security · defensive analysis · policy design · forensics
-
-### [Quantum JIT Guardian](https://github.com/Debrajdutta-Developer/quantum-jit-guardian)
-**Identity and just-in-time access research · TypeScript**
-
-Explores JIT access workflows, workload identity concepts, audit integrity, and post-quantum cryptography. Dashboard demonstrations may include synthetic telemetry and should not be interpreted as verified production operations.
-
-**Focus:** identity security · JIT access · audit integrity · PQC research
-
-### [K-Packet Fuzz](https://github.com/Debrajdutta-Developer/k-packet-fuzz)
-**Network protocol robustness research · C11**
-
-A controlled protocol-fuzzing research project with deterministic test cases and integration-oriented validation. Use only in isolated, explicitly authorized test environments.
-
-**Focus:** protocol security · fuzz testing · C systems programming
-
-### [ShadowSanitizer](https://github.com/Debrajdutta-Developer/shadow-sanitizer)
-**Native memory diagnostics research · C11**
-
-Explores shadow-memory tracking, allocation metadata, and runtime diagnostics for native-code memory-safety testing.
-
-**Focus:** memory safety · systems programming · defensive diagnostics
-
-## Systems and infrastructure engineering
-
-These projects extend my work into the lower layers of reliable and secure computing:
-
-- [EtherRoute](https://github.com/Debrajdutta-Developer/etherroute) — userspace networking and transport-protocol research in Java.
-- [AegisFS](https://github.com/Debrajdutta-Developer/aegis-fs) — experimental content-addressable block-storage prototype in C.
-- [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — a C virtual-machine and execution-debugging research project.
-- [StellarFS](https://github.com/Debrajdutta-Developer/stellar-fs) — in-memory filesystem-structure and block-allocation prototype in C.
-- [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — virtual-machine and language-runtime engineering.
-
-## Practice and simple web projects
-
-Small HTML/CSS/JavaScript experiments are grouped separately so they do not dilute the main engineering portfolio.
-
-- [Practice Projects Index](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PRACTICE-PROJECTS.md) — simple web pages, learning exercises, and legacy static-site experiments.
-- [Portfolio Audit](https://github.com/Debrajdutta-Developer/Debrajdutta-Developer/blob/main/PORTFOLIO-AUDIT.md) — merged changes, CI status, and manual follow-up items.
-
-## Additional systems and developer-tool research
-
-The following public repositories explore databases, runtimes, compilers, storage, search, and simulation. They are independent research implementations; feature maturity and performance should be assessed from each repository's source, tests, and CI results.
-
-### Data systems and storage
-- [AetherKV](https://github.com/Debrajdutta-Developer/aether-kv-lsm-storage) — Java LSM-style key-value storage research.
-- [ColumnaDB](https://github.com/Debrajdutta-Developer/columnadb) — Java column-oriented analytical database research.
-- [DistribuLog](https://github.com/Debrajdutta-Developer/distribulog-consensus-engine) — replicated-log and consensus research.
-- [Hyperion DB](https://github.com/Debrajdutta-Developer/hyperion-db) — C storage and transaction-engine research.
-- [KryptonDB](https://github.com/Debrajdutta-Developer/kryptondb) — embedded document database research.
-- [ChronoGraph DB](https://github.com/Debrajdutta-Developer/chronograph-db) — temporal graph storage research.
-- [OmniGraph DB](https://github.com/Debrajdutta-Developer/omnigraph-db) — in-memory property-graph prototype.
-- [NexusQL Engine](https://github.com/Debrajdutta-Developer/nexusql-engine) — experimental relational parser and storage-engine research.
-
-### Language runtimes and developer tools
-- [ByteScript VM](https://github.com/Debrajdutta-Developer/bytescript-vm) — C virtual-machine and bytecode-runtime research.
-- [Phantasm-VM](https://github.com/Debrajdutta-Developer/phantasm-vm) — deterministic virtual-machine and execution-debugging research.
-- [OmniLisp Interpreter](https://github.com/Debrajdutta-Developer/omnilisp-interpreter) — C interpreter and runtime research.
-- [OmniRegex Engine](https://github.com/Debrajdutta-Developer/omniregex-engine) — regular-expression automata research in C.
-- [PyTypeInfer Engine](https://github.com/Debrajdutta-Developer/py-type-infer-engine) — Python static type-inference research.
-- [OmniQuery Planner](https://github.com/Debrajdutta-Developer/omniquery-planner) — relational query-planning research.
-- [VeloSearch](https://github.com/Debrajdutta-Developer/velosearch) — lexical and vector-search research.
-
-### Networking, concurrency and simulation
-- [EtherRoute](https://github.com/Debrajdutta-Developer/etherroute) — userspace networking and transport-protocol research.
-- [VortexScheduler](https://github.com/Debrajdutta-Developer/vortex-scheduler-coroutine-runtime) — C coroutine scheduler/runtime research.
-- [OmniStream MQ](https://github.com/Debrajdutta-Developer/omnistream-mq) — Java messaging and event-streaming research.
-- [ChronosEngine](https://github.com/Debrajdutta-Developer/chronos-engine) — hybrid logical clock and event-sequencing research.
-- [ApexSim Engine](https://github.com/Debrajdutta-Developer/apexsim-engine) — discrete-event simulation research.
-- [NeuroAdapt Engine](https://github.com/Debrajdutta-Developer/neuroadapt-engine) — lightweight adaptive-policy and reinforcement-learning research.
-
-## Additional application and analysis projects
-
-- [KHS Study Kit](https://github.com/Debrajdutta-Developer/KHS-study-kit-) — student-learning application prototype covering study planning, textbook uploads, AI-assisted learning workflows, quizzes, and progress views. Supabase migrations and security boundaries are documented in the repository.
-- [Lost & Found Network](https://github.com/Debrajdutta-Developer/v0-lost-and-found-app) — Next.js application prototype for lost/found listings, maps, uploads, and messaging workflows.
-- [Amazon Storefront UI Demo](https://github.com/Debrajdutta-Developer/v0-amazon-clone-app) — Next.js storefront and cart interface prototype; not a live commerce integration.
-- [Passport Photo Studio](https://github.com/Debrajdutta-Developer/pasport-size-photo) — browser-based photo preparation interface using React, TypeScript, and Vite.
-- [Sales Performance Analysis](https://github.com/Debrajdutta-Developer/2nd-project-) — Python/pandas example for cleaning sales data, calculating KPIs, and plotting trends.
-- [AI & Robotics Summer Workshop Hub](https://github.com/Debrajdutta-Developer/summer-workshop-hub) — workshop enrolment and enquiry-management prototype with Supabase-backed admin workflows; apply the documented security migration before public use.
-- [NayePankh AI Navigator](https://github.com/Debrajdutta-Developer/naye-pankh-ai-navigator) — AI-assisted opportunity-navigation web application prototype.
-
-These repositories are application and learning prototypes. Their README files describe current setup requirements and limitations; no production deployment or security certification is implied.
-
-## Tools and technologies
-
-- **Languages:** Python, C, Java, JavaScript/TypeScript
-- **Security topics:** authentication, access control, API security, audit logging, detection engineering, Zero Trust concepts
-- **Infrastructure:** Linux, Git, GitHub Actions, PostgreSQL, Docker, REST APIs
-
-This list reflects tools and topics used or explored across projects; it is not a claim of professional proficiency in every item.
+| Directory | Contents |
+|---|---|
+| **[All Projects](./PROJECTS.md)** | Curated public project directory by engineering domain |
+| **[Practice Projects](./PRACTICE-PROJECTS.md)** | Simple HTML/CSS/JavaScript experiments and learning work |
+| **[Portfolio Audit](./PORTFOLIO-AUDIT.md)** | Security fixes, documentation changes, CI notes, and follow-up items |
 
 ## Engineering principles
 
 - Build for authorized, defensive use.
-- Verify claims against source code, tests, and reproducible demonstrations.
-- Distinguish implemented features from prototypes, simulations, and roadmap items.
-- Treat detection output as an investigative signal, not proof of compromise.
-- Never publish credentials, private data, or sensitive operational details.
+- Distinguish implemented functionality from prototypes, simulations, and planned work.
+- Validate changes with tests and inspectable evidence.
+- Treat security findings as signals to investigate, not unsupported claims.
+- Never commit credentials or private user data.
 
 ## Connect
 
 - **GitHub:** [@Debrajdutta-Developer](https://github.com/Debrajdutta-Developer)
 - **LinkedIn:** [Debraj Dutta](https://www.linkedin.com/in/debraj-dutta-cyber-security/)
 
----
-
-**The Ghost** · Learn. Build. Verify. Improve.
+<div align="center">
+  <sub>THE GHOST · BUILD / TEST / VERIFY / IMPROVE</sub>
+</div>
